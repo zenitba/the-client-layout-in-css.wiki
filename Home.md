@@ -19,4 +19,4 @@
 
 
 ### schetsen
-![IMG_1035](https://user-images.githubusercontent.com/112856019/199278296-0a4e0b77-5c42-4161-b79a-1518f520d5b3.jpg)
+![image](https://user-images.githubusercontent.com/112856019/199278439-4600938b-842a-40f0-b652-6ca8a6dd0ddb.png)
