@@ -1,4 +1,4 @@
-*** Basic-layout-1:** https://zenitba.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html
+**Basic-layout-1:** https://zenitba.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html
 *** Basic-layout-2:** https://zenitba.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html
 *** Basic-layout-3**: https://zenitba.github.io/the-client-layout-in-css/src/basic/basic-layout-3.html
 *** Basic-layout-4:** https://zenitba.github.io/the-client-layout-in-css/src/basic/basic-layout-4.html
