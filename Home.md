@@ -18,5 +18,5 @@
 
 
 
-### schetsen
+### Schetsen
 ![IMG_1035](https://user-images.githubusercontent.com/112856019/199278596-8de9f790-085f-40b6-b706-303b9e2396b0.jpg)
